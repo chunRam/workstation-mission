@@ -1,0 +1,11 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: my-nginx-volume
+    ports:
+      - "8080:80"
+    volumes:
+      - webdata:/usr/share/nginx/html
+
+volumes:
+  webdata:
