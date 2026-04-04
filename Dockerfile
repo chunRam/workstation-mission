@@ -1,2 +1,3 @@
 FROM nginx:alpine
-COPY app/ /usr/share/nginx/html/
+LABEL org.opencontainers.image.title="my-custom-nginx"
+COPY site/ /usr/share/nginx/html/
